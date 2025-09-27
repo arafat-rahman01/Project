@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html, body {
+    width: 100%;
+    height: 100%;
+}
+#main {
+    width: 100%;
+    padding-top: 10vh; /* To make space for the fixed header */
+}
+#header {
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    top: 0;
+    background-color: white; /* Add background color to make the header visible */
+    z-index: 1000; /* Ensure the header is above other content */
+}
+#logo {
+    height: 70%;
+    margin: 20px;
+}
+#logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.texts {
+    color: rgb(9, 9, 111);
+    margin: 10px;
+    display: flex;
+}
+#page1, #page2 {
+    height: 90vh;
+    width: 100%;
+}
+#page1 {
+    background-color: salmon;
+}
+#page2 {
+    background-color: rgb(72, 99, 11);
+}

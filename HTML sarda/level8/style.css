@@ -1,0 +1,18 @@
+.loader{
+    width: 200px;
+    height: 200px;
+    border: 20px solid blue;
+    border-top: 20px solid black;
+    border-radius: 50%;
+
+    animation: spainAnimate 1s steps(6) 0s infinite normal;
+}
+
+@keyframes spainAnimate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
